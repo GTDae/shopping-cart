@@ -1,0 +1,50 @@
+.picker {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  /* The buttons and box sit flush, so the focus ring must not be clipped. */
+}
+
+.picker button {
+  width: 2.5rem;
+  min-height: 2.5rem;
+  padding: 0;
+  background: var(--panel);
+  border: 0;
+  color: var(--text);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.picker button:first-of-type {
+  border-radius: 5px 0 0 5px;
+}
+
+.picker button:last-of-type {
+  border-radius: 0 5px 5px 0;
+}
+
+.picker button:hover:not(:disabled) {
+  color: var(--green);
+}
+
+.picker button:disabled {
+  color: #5d706b;
+  cursor: default;
+}
+
+.picker input {
+  width: 3rem;
+  padding: 0;
+  background: var(--ink);
+  border: 0;
+  border-inline: 1px solid var(--line);
+  color: var(--text);
+  text-align: center;
+}
+
+.picker :focus-visible {
+  position: relative;
+  outline-offset: 1px;
+}
