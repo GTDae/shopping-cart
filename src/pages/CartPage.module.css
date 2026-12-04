@@ -1,0 +1,30 @@
+.empty p {
+  margin: 0.5rem 0 1.25rem;
+  font-size: 1.1rem;
+}
+
+.lines {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.summary {
+  margin-top: 1.5rem;
+  text-align: right;
+}
+
+.total {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.total strong {
+  color: var(--green);
+}
+
+.note {
+  margin: 0.25rem 0 1rem;
+  color: var(--muted);
+}

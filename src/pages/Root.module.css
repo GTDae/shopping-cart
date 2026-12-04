@@ -1,0 +1,22 @@
+.page {
+  width: min(100% - 2rem, 70rem);
+  margin: 0 auto;
+}
+
+.main {
+  padding-block: 2rem;
+  min-height: 60vh;
+}
+
+/* Focus is moved here on a change of page. It is not something you tab to,
+   so it does not need a ring. */
+.main:focus {
+  outline: none;
+}
+
+.footer {
+  padding-block: 1.5rem 3rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
