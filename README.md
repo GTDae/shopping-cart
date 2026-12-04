@@ -2,6 +2,8 @@
 
 A mock shop with a working cart. Nothing can be bought. Built for [The Odin Project](https://www.theodinproject.com/lessons/node-path-react-new-shopping-cart)'s React course.
 
+![The Padstal shop home page with three featured products](docs/screenshot.jpg)
+
 **Live:** https://gtdae.github.io/shopping-cart/
 
 ## What it does
