@@ -1,0 +1,78 @@
+.line {
+  display: grid;
+  grid-template-columns: 5rem 1fr auto auto;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.picture {
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  height: 5rem;
+  padding: 0.4rem;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.picture img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.what h2 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.what p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+}
+
+.remove {
+  padding: 0.45rem 0.6rem;
+  background: none;
+  border: 0;
+  color: var(--red);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.total {
+  min-width: 5.5rem;
+  margin: 0;
+  font-weight: 700;
+  text-align: right;
+}
+
+/* On a narrow screen the controls and the total drop under the title. */
+@media (max-width: 40rem) {
+  .line {
+    grid-template-columns: 5rem 1fr;
+  }
+
+  .controls {
+    grid-column: 1 / -1;
+  }
+
+  .total {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+}
